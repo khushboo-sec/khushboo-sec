@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**khushboo-sec/khushboo-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an experienced **SEO Manager** transitioning into **AI Security Engineering**.
+I have dedicated this year to a rigorous, self-structured bootcamp to master the fundamentals of DevSecOps and AI Safety.
 
-Here are some ideas to get you started:
+- 🔭 **Current Phase:** Infrastructure Basics.
+- 🌱 **Currently Learning:** Linux Command Line & Git.
+- ✅ **Skills Mastered:** (Loading...)
+- 🎯 **The Goal:** Moving from optimizing algorithms (SEO) to securing them (AI Security).
+- ⚡ **Philosophy:** Deep understanding over speed.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=khushboo-sec&show_icons=true&theme=radical)
